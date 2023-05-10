@@ -1,5 +1,5 @@
 ### Bienvenido a mi Whipped Cream 
-github.com/cristiansanchez79/Emprendimiento112023/blob/main/whipped%20cream.gif
+https://github.com/cristiansanchez79/Emprendimiento112023/blob/main/whipped%20cream.gif
 por:
 1. Cristian Sanchez: Coordinador, 
 1. Ebelin Rios: Diseñadora,
